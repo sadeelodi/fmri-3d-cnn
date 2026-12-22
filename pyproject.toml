@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmri-3d-cnn"
+version = "1.0.0"
+description = "Reproducible volumetric fMRI classification and 3D Grad-CAM research demonstration"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "numpy>=1.26,<3",
+    "nibabel>=5.2,<6",
+    "nilearn>=0.12,<0.15",
+    "torch>=2.3,<3",
+    "scikit-learn>=1.4,<2",
+    "matplotlib>=3.8,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "jupyterlab>=4,<5"]
+
+[project.scripts]
+fmri-cnn = "fmri_cnn.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

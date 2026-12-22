@@ -1,0 +1,84 @@
+{
+  "data_kind": "synthetic",
+  "clinical_validation": false,
+  "config": {
+    "seed": 42,
+    "epochs": 10,
+    "batch_size": 6,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "threads": 2,
+    "device": "cpu"
+  },
+  "input_shape": [
+    1,
+    24,
+    24,
+    24
+  ],
+  "model_parameters": 14570,
+  "split_counts": {
+    "train": {
+      "subjects": 28,
+      "class_0": 14,
+      "class_1": 14
+    },
+    "validation": {
+      "subjects": 10,
+      "class_0": 5,
+      "class_1": 5
+    },
+    "test": {
+      "subjects": 10,
+      "class_0": 5,
+      "class_1": 5
+    }
+  },
+  "best_epoch_by_validation_loss": 10,
+  "test_cnn": {
+    "n": 10,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "f1_class_1": 1.0,
+    "sensitivity_class_1": 1.0,
+    "specificity_class_0": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ]
+  },
+  "test_logistic_baseline": {
+    "n": 10,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "f1_class_1": 1.0,
+    "sensitivity_class_1": 1.0,
+    "specificity_class_0": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu",
+    "numpy": "2.3.5",
+    "nilearn": "0.12.1",
+    "nibabel": "5.5.0",
+    "scikit_learn": "1.8.0"
+  }
+}
